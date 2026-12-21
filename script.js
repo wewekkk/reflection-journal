@@ -54,7 +54,7 @@ const I18N = {
       "那時候我心裡一直有個盲點：既然最後產出只是一個口頭提案，為什麼它要叫做「設計」思考？我只感覺到「發想」，感覺不到「設計」。",
 
     "t1.c2.tag": "同理心活動 · 真實日常",
-    "t1.c2.title": "原來我們畫的不是陌生人，而是晚睡的自己。",
+    "t1.c2.title": "與他人同理自己共同的問題",
     "t1.c2.p1":
       "第一次讓我覺得設計思考「不再那麼遙遠」，是課堂上練習同理心的那個活動。我們那一組試著描繪一個虛擬人物的一天，把組員身上都有的困擾放進她身上——像我們共同的問題就是「晚睡」、作息塞得太滿、還有伴隨而來的社交壓力。",
     "t1.c2.p2":
@@ -237,7 +237,7 @@ const I18N = {
       "I kept carrying a quiet doubt: if the output is just a slide deck full of big ideas, where is the “design” in design thinking?",
 
     "t1.c2.tag": "Empathy Activity · Real Life",
-    "t1.c2.title": "We weren't sketching a stranger—we were sketching our late-night selves.",
+    "t1.c2.title": "Empathizing with Others Through Shared Struggles",
     "t1.c2.p1":
       "The first moment the method felt close to home was the empathy exercise. My group sketched a persona's day around a problem we all genuinely shared: staying up late, a packed routine, and social pressure.",
     "t1.c2.p2":
