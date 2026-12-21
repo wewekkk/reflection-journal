@@ -1,0 +1,101 @@
+<svg viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" fill="none" />
+
+  <!-- Warm organic paper blotches underneath -->
+  <ellipse cx="320" cy="252" rx="236" ry="152" fill="#EFE4D2" opacity="0.72" />
+  <circle cx="145" cy="145" r="56" fill="#DCE6E9" opacity="0.55" />
+  <circle cx="496" cy="340" r="64" fill="#E0E8DC" opacity="0.65" />
+
+  <!-- Brass ruler resting diagonally behind -->
+  <g transform="translate(82 318) rotate(-18)">
+    <rect x="0" y="0" width="210" height="28" rx="4" fill="#E5C58A" stroke="#2B2622" stroke-width="1.6" />
+    <g stroke="#2B2622" stroke-width="1.2">
+      <line x1="20" y1="0" x2="20" y2="10" />
+      <line x1="40" y1="0" x2="40" y2="7" />
+      <line x1="60" y1="0" x2="60" y2="10" />
+      <line x1="80" y1="0" x2="80" y2="7" />
+      <line x1="100" y1="0" x2="100" y2="10" />
+      <line x1="120" y1="0" x2="120" y2="7" />
+      <line x1="140" y1="0" x2="140" y2="10" />
+      <line x1="160" y1="0" x2="160" y2="7" />
+      <line x1="180" y1="0" x2="180" y2="10" />
+    </g>
+  </g>
+
+  <!-- Pencil stub resting right side -->
+  <g transform="translate(468 92) rotate(32)">
+    <rect x="0" y="0" width="12" height="128" rx="2" fill="#C99341" stroke="#2B2622" stroke-width="1.6" />
+    <rect x="0" y="0" width="12" height="14" fill="#E3B1A1" stroke="#2B2622" stroke-width="1.5" />
+    <rect x="0" y="12" width="12" height="8" fill="#D2CFC8" stroke="#2B2622" stroke-width="1.4" />
+    <path d="M0 128 L6 146 L12 128 Z" fill="#F4E8D2" stroke="#2B2622" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M4 140 L6 146 L8 140 Z" fill="#2B2622" />
+  </g>
+
+  <!-- Peeking sticky note cards rising out of the open wallet -->
+  <g transform="translate(178 92) rotate(-7)">
+    <rect width="112" height="96" rx="4" fill="#FCF9F3" stroke="#2B2622" stroke-width="1.5" />
+    <line x1="16" y1="26" x2="90" y2="26" stroke="#C96B4B" stroke-width="2" stroke-linecap="round" />
+    <line x1="16" y1="44" x2="82" y2="44" stroke="#8F8479" stroke-width="1.6" stroke-linecap="round" />
+    <line x1="16" y1="60" x2="68" y2="60" stroke="#8F8479" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+
+  <g transform="translate(310 74) rotate(8)">
+    <rect width="108" height="106" rx="4" fill="#DCE6E9" stroke="#2B2622" stroke-width="1.5" />
+    <circle cx="54" cy="38" r="18" fill="#FCF9F3" stroke="#4F7480" stroke-width="1.5" stroke-dasharray="3 3" />
+    <path d="M32 76 Q54 62 76 76" stroke="#4F7480" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  <!-- Small sage swatch card -->
+  <g transform="translate(248 118) rotate(-2)">
+    <rect width="92" height="72" rx="6" fill="#6E8765" stroke="#2B2622" stroke-width="1.5" />
+    <rect x="8" y="8" width="76" height="56" rx="3" stroke="#FCF9F3" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.8" />
+    <circle cx="46" cy="36" r="10" fill="#FCF9F3" opacity="0.85" />
+  </g>
+
+  <!-- Main Open Handmade Wallet (Centerpiece) -->
+  <g transform="translate(136 168)">
+    <!-- Soft shadow -->
+    <rect x="10" y="18" width="368" height="202" rx="22" fill="#2B2622" opacity="0.1" />
+    <!-- Outer cover -->
+    <rect x="0" y="0" width="368" height="202" rx="20" fill="#C96B4B" stroke="#2B2622" stroke-width="2.2" />
+    <!-- Center fold crease -->
+    <line x1="184" y1="6" x2="184" y2="196" stroke="#2B2622" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.45" />
+    <!-- Hand-stitched border -->
+    <rect x="10" y="10" width="348" height="182" rx="14" stroke="#FCF9F3" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.85" />
+
+    <!-- Left pocket: stepped card slots -->
+    <rect x="24" y="54" width="144" height="122" rx="8" fill="#E39A7E" stroke="#2B2622" stroke-width="1.6" />
+    <!-- Tiny card peeking from slot 1 -->
+    <rect x="38" y="34" width="116" height="44" rx="5" fill="#F4E8D2" stroke="#2B2622" stroke-width="1.4" />
+    <line x1="50" y1="48" x2="96" y2="48" stroke="#C99341" stroke-width="2" stroke-linecap="round" />
+    <!-- Slot 2 -->
+    <path d="M24 88 H168 V168 C168 172.4 164.4 176 160 176 H32 C27.6 176 24 172.4 24 168 V88 Z" fill="#B85C3D" stroke="#2B2622" stroke-width="1.6" />
+    <!-- Curved thumb cutout -->
+    <path d="M74 88 C74 102, 118 102, 118 88" fill="#E39A7E" stroke="#2B2622" stroke-width="1.4" />
+    <rect x="34" y="104" width="124" height="62" rx="4" stroke="#FCF9F3" stroke-width="1.1" stroke-dasharray="4 4" opacity="0.7" />
+
+    <!-- Right pocket: coin pouch with brass snap -->
+    <rect x="200" y="52" width="144" height="124" rx="10" fill="#B85C3D" stroke="#2B2622" stroke-width="1.6" />
+    <path d="M200 62 C200 56.5 204.5 52 210 52 H334 C339.5 52 344 56.5 344 62 V92 C344 104 200 104 200 92 V62 Z" fill="#FCF9F3" stroke="#2B2622" stroke-width="1.7" />
+    <!-- Brass snap button -->
+    <circle cx="272" cy="86" r="10" fill="#C99341" stroke="#2B2622" stroke-width="1.7" />
+    <circle cx="272" cy="86" r="4" fill="#FCF9F3" stroke="#2B2622" stroke-width="1.1" />
+    <!-- Coin pouch stitches -->
+    <path d="M210 112 V166 H334 V112" stroke="#FCF9F3" stroke-width="1.1" stroke-dasharray="4 4" opacity="0.75" fill="none" />
+
+    <!-- Little paper clip attached to top left edge -->
+    <path d="M70 -10 V32 C70 40 82 40 82 32 V-4 C82 -14 66 -14 66 -4 V24" stroke="#4F7480" stroke-width="2.4" stroke-linecap="round" fill="none" />
+  </g>
+
+  <!-- Playful editorial annotation sparks -->
+  <g stroke="#C99341" stroke-width="2" stroke-linecap="round">
+    <line x1="120" y1="100" x2="132" y2="112" />
+    <line x1="138" y1="90" x2="140" y2="105" />
+    <line x1="108" y1="120" x2="124" y2="124" />
+  </g>
+
+  <!-- Two small coins resting beside the wallet -->
+  <circle cx="526" cy="346" r="18" fill="#E5C58A" stroke="#2B2622" stroke-width="1.6" />
+  <circle cx="526" cy="346" r="11" stroke="#C99341" stroke-width="1.2" stroke-dasharray="3 2" />
+  <circle cx="556" cy="378" r="12" fill="#DCE6E9" stroke="#2B2622" stroke-width="1.5" />
+</svg>

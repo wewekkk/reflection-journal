@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>從模糊到對焦｜From Blurry to Clear — Iris's Design Thinking Reflection</title>
+  <meta name="description" content="A bilingual interactive editorial journal reflecting on 3–4 months of learning Design Thinking, starting small, and navigating future uncertainty." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle paper grain overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Minimal editorial masthead -->
+  <header class="masthead" id="masthead">
+    <div class="progress-hairline" id="progressBar" aria-hidden="true"></div>
+    <div class="masthead-inner">
+      <a href="#top" class="masthead-brand">
+        <span class="issue-dot"></span>
+        <span data-i18n="meta.issue">ISSUE 01 · 2026</span>
+      </a>
+
+      <nav class="masthead-nav" aria-label="Chapter Navigation">
+        <a href="#track-design" data-i18n="nav.design">I. 設計</a>
+        <a href="#track-future" data-i18n="nav.future">II. 未來</a>
+        <a href="#convergence" data-i18n="nav.convergence">交會</a>
+        <a href="#next-steps" data-i18n="nav.next">未完待續</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" class="lang-btn is-active" data-lang="zh" aria-pressed="true">繁中</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO: BLUR TO FOCUS ==================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Floating anxious words that sharpen / settle as user focuses -->
+      <div class="drift-layer" id="driftLayer" aria-hidden="true">
+        <span class="drift-word w1" data-i18n="hero.drift1">商業提案好空泛</span>
+        <span class="drift-word w2" data-i18n="hero.drift2">哪裡都能走</span>
+        <span class="drift-word w3" data-i18n="hero.drift3">設計到底在哪？</span>
+        <span class="drift-word w4" data-i18n="hero.drift4">怕走彎路</span>
+        <span class="drift-word w5" data-i18n="hero.drift5">永續設計會不會太空？</span>
+        <span class="drift-word w6" data-i18n="hero.drift6">只解小問題有用嗎？</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span data-i18n="hero.eyebrow">期末反思手札 · 3–4 個月的轉變</span>
+          </p>
+
+          <h1 id="hero-title" class="hero-title" data-i18n-html="hero.title">
+            從<em>模糊</em><br />到<em>對焦</em>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            這三、四個月，我原本以為這堂課會幫我「找到一個完美的答案」。沒想到最後留下的，是兩件更安靜、卻更真實的收穫：重新懂了什麼叫「設計」，也終於不再那麼害怕未來暫時的模糊。
+          </p>
+
+          <!-- Tactile Blur-to-Focus Control -->
+          <div class="focus-widget" aria-label="Focus lens control">
+            <div class="focus-widget-top">
+              <span class="hand-note" data-i18n="hero.focusHint">試著轉動焦距，看看這學期改變了什麼 ↘</span>
+              <span class="focus-readout" id="focusReadout">30%</span>
+            </div>
+            <div class="focus-slider-row">
+              <button type="button" class="focus-end-btn" id="focusBlurBtn" data-i18n="hero.blurLabel">模糊</button>
+              <input
+                type="range"
+                id="focusRange"
+                min="0"
+                max="100"
+                value="35"
+                aria-label="Adjust visual clarity from blurry to focused"
+              />
+              <button type="button" class="focus-end-btn" id="focusClearBtn" data-i18n="hero.clearLabel">對焦</button>
+            </div>
+          </div>
+
+          <div class="hero-tracks">
+            <a href="#track-design" class="track-pill pill-terracotta">
+              <span class="pill-num">01</span>
+              <span data-i18n="hero.track1">重新看見「設計」</span>
+            </a>
+            <a href="#track-future" class="track-pill pill-sage">
+              <span class="pill-num">02</span>
+              <span data-i18n="hero.track2">重新安放「未來」</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-art-frame">
+          <div class="hero-art-inner" id="heroArtFocus">
+            <img
+              src="assets/hero-focus.svg"
+              alt="Editorial illustration of a brass viewfinder focusing on small everyday objects"
+              class="editorial-img"
+            />
+          </div>
+          <figcaption class="art-caption">
+            <span class="hand-note" data-i18n="hero.artNote">fig. 01 — 把原本飄在空中的焦慮，慢慢框進眼前的小事裡。</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-meta-strip">
+        <div>
+          <span class="meta-label" data-i18n="meta.authorLabel">作者 / AUTHOR</span>
+          <span class="meta-val">Iris</span>
+        </div>
+        <div>
+          <span class="meta-label" data-i18n="meta.courseLabel">課程 / COURSE</span>
+          <span class="meta-val" data-i18n="meta.courseVal">設計思考 · 個人成長期末反思</span>
+        </div>
+        <div>
+          <span class="meta-label" data-i18n="meta.periodLabel">時間 / SPAN</span>
+          <span class="meta-val" data-i18n="meta.periodVal">Autumn 2026 · 3–4 Months</span>
+        </div>
+        <div>
+          <span class="meta-label" data-i18n="meta.formatLabel">閱讀方式 / FORMAT</span>
+          <span class="meta-val" data-i18n="meta.formatVal">雙語互動手札（可切換繁中 / EN）</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Prologue Note -->
+    <section class="prologue reveal">
+      <div class="prologue-card">
+        <span class="tape tape-left" aria-hidden="true"></span>
+        <span class="tape tape-right" aria-hidden="true"></span>
+        <p class="prologue-kicker" data-i18n="prologue.kicker">寫在前面 · Editor's Note</p>
+        <p class="prologue-text" data-i18n="prologue.text">
+          這份反思不想寫成一篇「我每週都完美執行計畫、最後大澈大悟」的故事。老實說，我沒把晚睡的個人專案做起來，也沒有每週照表查碩士。但正是那些卡住的瞬間、課堂裡的小活動、一部影片，還有下課後和老師及同學的幾句對話，讓我看見這學期的自己真的長出了一點不一樣的視角。
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== TRACK I: RE-LEARNING DESIGN ==================== -->
+    <section class="chapter-section track-design" id="track-design">
+      <div class="section-banner reveal">
+        <div class="banner-index">TRACK 01</div>
+        <div class="banner-body">
+          <h2 class="section-title" data-i18n="t1.title">重新看見「設計」</h2>
+          <p class="section-subtitle" data-i18n="t1.subtitle">
+            從「這只是空泛的提案發想吧？」到第一次真的理解：為什麼它叫做設計思考。
+          </p>
+        </div>
+      </div>
+
+      <!-- 1.1 Before -->
+      <article class="spread spread-narrow reveal">
+        <div class="chapter-label">
+          <span>01</span>
+          <span data-i18n="t1.c1.tag">以前的盲點</span>
+        </div>
+        <h3 class="spread-heading" data-i18n="t1.c1.title">「只覺得像發想，完全感覺不到設計在哪裡。」</h3>
+        <div class="prose">
+          <p data-i18n="t1.c1.p1">
+            其實這不是我第一次接觸「設計思考」。以前在一些課堂或活動裡，它常常被拿來做商業提案發想，或是解決某種龐大的社會創新問題。每次討論到最後，我都覺得流程很抽象、結論很空泛——好像我們只是圍在一起想出一個聽起來很偉大的點子，卻摸不著也碰不到。
+          </p>
+          <p data-i18n="t1.c1.p2">
+            那時候我心裡一直有個盲點：既然最後產出只是一個口頭提案，為什麼它要叫做「設計」思考？我只感覺到「發想」，感覺不到「設計」。
+          </p>
+        </div>
+      </article>
+
+      <!-- 1.2 Late-night empathy activity with REAL uploaded photo -->
+      <article class="spread spread-asymmetric reveal">
+        <div class="spread-text">
+          <div class="chapter-label">
+            <span>02</span>
+            <span data-i18n="t1.c2.tag">同理心活動 · 真實日常</span>
+          </div>
+          <h3 class="spread-heading" data-i18n="t1.c2.title">原來我們畫的不是陌生人，而是晚睡的自己。</h3>
+          <div class="prose">
+            <p data-i18n="t1.c2.p1">
+              第一次讓我覺得設計思考「不再那麼遙遠」，是課堂上練習同理心的那個活動。我們那一組試著描繪一個虛擬人物的一天，把組員身上都有的困擾放進她身上——像我們共同的問題就是「晚睡」、作息塞得太滿、還有伴隨而來的社交壓力。
+            </p>
+            <p data-i18n="t1.c2.p2">
+              我們給她畫了黑眼圈、巧克力、薯條跟飲料，列了四個看起來很可愛又具體的目標：一週少於兩次宵夜、固定作息、專注自己的優先順序、還有更彈性地調整日常。
+            </p>
+            <p class="honest-whisper" data-i18n="t1.c2.honest">
+              說實話，這個後來本來應該延伸成我的個人發展計畫，但最後我實在有點做不到，就沒有繼續執行。不過整個同理與發想的過程，還是第一次讓我真的感覺到：喔，這套方法真的有碰到我的日常生活。
+            </p>
+          </div>
+
+          <div class="poster-goals" aria-label="Goals from the class poster">
+            <span class="mini-tag">01 · &lt; 2× late-night snacks</span>
+            <span class="mini-tag">02 · Fixed sleep schedule</span>
+            <span class="mini-tag">03 · Own priority</span>
+            <span class="mini-tag">04 · Flexible routine</span>
+          </div>
+        </div>
+
+        <figure class="polaroid-figure">
+          <div class="polaroid-card" id="openPosterModal" role="button" tabindex="0" aria-label="View larger class poster">
+            <span class="tape tape-top" aria-hidden="true"></span>
+            <img
+              src="assets/late-night-persona.jpg"
+              alt="Hand-drawn empathy persona poster created by Iris and classmates about late-night sleep challenges, featuring challenges, bio, interests, and 4 goals"
+            />
+            <figcaption class="polaroid-caption">
+              <span data-i18n="t1.c2.photoCap">課堂手繪海報｜「晚睡女大生」同理練習（點圖可放大）</span>
+              <span class="hand-note zoom-hint" data-i18n="t1.c2.zoom">↗ click to zoom</span>
+            </figcaption>
+          </div>
+          <p class="margin-doodle" data-i18n="t1.c2.doodle">
+            * 黑眼圈畫得特別真實的那一位，其實就是我們每個人。
+          </p>
+        </figure>
+      </article>
+
+      <!-- 1.3 Wallet Redesign Interactive Pocket Explorer -->
+      <article class="spread spread-reverse reveal">
+        <div class="spread-visual">
+          <img
+            src="assets/wallet-sketch.svg"
+            alt="Warm editorial illustration of an open handmade wallet with sketches, notes, ruler, and swatches"
+            class="editorial-img"
+          />
+          <p class="art-caption hand-note" data-i18n="t1.c3.artNote">
+            fig. 02 — 當對象從「抽象議題」變成「手裡的錢包」。
+          </p>
+        </div>
+
+        <div class="spread-text">
+          <div class="chapter-label">
+            <span>03</span>
+            <span data-i18n="t1.c3.tag">設計錢包 · 關鍵轉折</span>
+          </div>
+          <h3 class="spread-heading" data-i18n="t1.c3.title">「啊，難怪叫做『設計』思考。」</h3>
+          <div class="prose">
+            <p data-i18n="t1.c3.p1">
+              另一個讓我印象很深的活動，是重新設計一個錢包——思考它到底要怎麼改，才能更貼合使用者的真實需求。老實說，它的思考步驟跟我以前做商業提案、社會創新時用到的非常像；但神奇的是，這次的對象是一個摸得到的「物品」。
+            </p>
+          </div>
+
+          <!-- Interactive "Open the Wallet Pockets" card switcher -->
+          <div class="wallet-pockets" id="walletPockets">
+            <div class="pocket-tabs" role="tablist" aria-label="Wallet reflection pockets">
+              <button type="button" class="pocket-tab is-active" role="tab" aria-selected="true" data-pocket="before" data-i18n="t1.c3.tab1">夾層 01｜以前</button>
+              <button type="button" class="pocket-tab" role="tab" aria-selected="false" data-pocket="shift" data-i18n="t1.c3.tab2">夾層 02｜差異</button>
+              <button type="button" class="pocket-tab" role="tab" aria-selected="false" data-pocket="insight" data-i18n="t1.c3.tab3">夾層 03｜頓悟</button>
+            </div>
+            <div class="pocket-panel" id="pocketPanel" role="tabpanel">
+              <p id="pocketText" data-i18n="t1.c3.panel1">
+                以前想提案時，題目總是太大、太抽象，讓人覺得「講得很漂亮但不知道怎麼落地」，好像只是在腦袋裡空轉發想。
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 1.4 MRI Pirate Adventure TEDx Talk -->
+      <article class="spread spread-asymmetric reveal">
+        <div class="spread-text">
+          <div class="chapter-label">
+            <span>04</span>
+            <span data-i18n="t1.c4.tag">課堂影片 · TEDx 啟發</span>
+          </div>
+          <h3 class="spread-heading" data-i18n="t1.c4.title">當冰冷的核磁共振室，變成一艘海盜冒險船。</h3>
+          <div class="prose">
+            <p data-i18n="t1.c4.p1">
+              老師在課堂上放過一部很讓人印象深刻的 TEDx 演講（Doug Dietz 談兒童醫療體驗的設計改造）。原本那個核磁共振（MRI）的機器對小朋友來說像個巨大的怪獸，冰冷、吵雜、讓人害怕得不敢進去。
+            </p>
+            <p data-i18n="t1.c4.p2">
+              後來他沒有只從工程角度去改機器，而是站在孩子的視角重新設計整個環境——加入海盜冒險船（以及叢林／太空等不同主題場景），把原本令人恐懼的檢查變成一場遊戲。那一刻我真的被擊中了：原來設計思考不是只停在發想紙上，它可以很溫柔、很具體地解決一個真實的人正在經歷的恐懼。
+            </p>
+          </div>
+          <div class="fact-footnote">
+            <span class="footnote-dot"></span>
+            <span data-i18n-html="t1.c4.footnote">
+              小筆記｜我最記得海盜船主題，回查後也確認該 TEDx 演講（Doug Dietz, <em>Transforming healthcare for children and their families</em>）中的 Adventure Series 還包含叢林露營、太空船等情境，讓兒童檢查需要鎮靜的比例大幅下降。
+            </span>
+          </div>
+        </div>
+
+        <div class="spread-visual">
+          <img
+            src="assets/mri-adventure.svg"
+            alt="Storybook editorial illustration of a circular medical archway transformed into a playful pirate adventure ship deck with waves and lanterns"
+            class="editorial-img"
+          />
+          <p class="art-caption hand-note" data-i18n="t1.c4.artNote">
+            fig. 03 — 沒有換掉整台機器，卻徹底改變了「害怕」這件事。
+          </p>
+        </div>
+      </article>
+
+      <!-- 1.5 Pull-quote Turning Point: Talking with Jenson -->
+      <article class="quote-spread reveal">
+        <div class="quote-card">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p class="quote-kicker" data-i18n="t1.c5.kicker">05 · 課後和老師 Jenson 的那次對話</p>
+          <blockquote data-i18n="t1.c5.quote">
+            「解決一個小的問題並不是壞事——大多數事情，本來就是從小開始的。」
+          </blockquote>
+          <div class="quote-context">
+            <p data-i18n="t1.c5.p1">
+              看完核磁共振那部影片後，我鼓起勇氣去問老師一個一直困擾我的問題：每次想解決方案，我都害怕「只挑一個小問題，客群會不會太小、太沒用？」所以我總是忍不住想讓一個解法涵蓋越多問題越好——但結果要嘛變得很空泛，要嘛完全不切實際。
+            </p>
+            <p data-i18n="t1.c5.p2">
+              聽完老師那句話，我突然有一種茅塞頓開的感覺。以前我為什麼從來沒有這樣想過？原來很多真正成功的事情，本來就是在不經意間從一個小切口慢慢長出來的，而不是一開始就靠完美的宏大計畫硬算出來。
+            </p>
+          </div>
+          <p class="hand-note quote-sign" data-i18n="t1.c5.sign">— 原來「小」，一點都不丟臉。</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Gentle Hairline Divider -->
+    <div class="divider-ornament reveal" aria-hidden="true">
+      <span></span>
+      <span class="ornament-diamond">◇</span>
+      <span></span>
+    </div>
+
+    <!-- ==================== TRACK II: RE-IMAGINING MY FUTURE ==================== -->
+    <section class="chapter-section track-future" id="track-future">
+      <div class="section-banner reveal">
+        <div class="banner-index sage-index">TRACK 02</div>
+        <div class="banner-body">
+          <h2 class="section-title" data-i18n="t2.title">重新安放「未來」</h2>
+          <p class="section-subtitle" data-i18n="t2.subtitle">
+            關於太廣的本科、焦慮的碩士探索、AI 時代的軟實力，以及學會向外提問。
+          </p>
+        </div>
+      </div>
+
+      <!-- 2.1 Why I took this course -->
+      <article class="spread spread-narrow reveal">
+        <div class="chapter-label sage-label">
+          <span>06</span>
+          <span data-i18n="t2.c1.tag">選課初衷 · 太廣的困擾</span>
+        </div>
+        <h3 class="spread-heading" data-i18n="t2.c1.title">「哪裡都可以走」的自由，有時反而讓人最不知道怎麼選。</h3>
+        <div class="prose">
+          <p data-i18n="t2.c1.p1">
+            其實這堂課對我未來最大的影響，回到我一開始為什麼想選它：我的本科非常廣。當你覺得自己「哪裡都可以走」的時候，最焦慮的反而是不知道哪一條路才是最適合自己的，深怕自己走錯、走冤枉路。當初我想的是，也許能透過這堂課不斷地「收斂」，最後清楚決定我要念什麼碩士。
+          </p>
+          <p data-i18n="t2.c1.p2">
+            老師也曾經建議我做一個個人 project，每個禮拜看幾間研究所、了解它的課程與出路。老實說，我沒有真的每週按表操課——但其實那段時間我一直都有在默默查，只是越看越覺得「好像少了一點什麼」。真正讓我有興趣的方向，例如永續設計，又讓我忍不住擔心：這個會不會太空泛了？結果越看越迷茫。
+          </p>
+        </div>
+      </article>
+
+      <!-- 2.2 Two quiet moments of relief -->
+      <article class="spread reveal">
+        <div class="chapter-label sage-label">
+          <span>07</span>
+          <span data-i18n="t2.c2.tag">被安慰到的瞬間</span>
+        </div>
+        <h3 class="spread-heading" data-i18n="t2.c2.title">原來不用急著知道全部，而且不只我一個人這麼焦慮。</h3>
+
+        <div class="two-col-cards">
+          <div class="story-card">
+            <span class="card-badge badge-ochre" data-i18n="t2.c2.card1Tag">分享時刻 · Speaker / Story</span>
+            <h4 data-i18n="t2.c2.card1Title">「先去工作，之後再決定念什麼碩士。」</h4>
+            <p data-i18n="t2.c2.card1Body">
+              有一次上台分享的內容提到，他當初其實沒有馬上接著念碩士，而是剛好有機會就先去工作，在真實經歷之後才更清楚自己想要什麼。最後他說，其實不用那麼擔心不知道要幹嘛，順其自然就好。那句話很簡單，卻讓我緊繃了很久的焦慮一下子鬆開了。
+            </p>
+          </div>
+
+          <div class="story-card">
+            <span class="card-badge badge-teal" data-i18n="t2.c2.card2Tag">同系討論 · Peers</span>
+            <h4 data-i18n="t2.c2.card2Title">「原來我們每個人，都在煩惱同一件事。」</h4>
+            <p data-i18n="t2.c2.card2Body">
+              還有一次課堂活動要討論未來的煩惱，我們那一組剛好都是自己系上的同學。聊著聊著才發現，原來大家心裡卡著的是幾乎一樣的焦慮——不知道該念什麼碩士、不知道這樣選好不好。那一刻我真的被好好安慰到了：迷茫不是我個人的失敗，而是這個階段很真實的風景。
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2.3 Aalto Creative Sustainability & AI Era -->
+      <article class="spread spread-reverse reveal">
+        <div class="spread-visual">
+          <img
+            src="assets/future-compass.svg"
+            alt="Poetic editorial illustration of winding pathways across gentle hills, a brass compass, botanical leaf sprig, and origami paper airplanes"
+            class="editorial-img"
+          />
+          <p class="art-caption hand-note" data-i18n="t2.c3.artNote">
+            fig. 04 — 寬廣不是缺點，而是跨界與連結的空間。
+          </p>
+        </div>
+
+        <div class="spread-text">
+          <div class="chapter-label sage-label">
+            <span>08</span>
+            <span data-i18n="t2.c3.tag">新的方向 · AI 時代的軟實力</span>
+          </div>
+          <h3 class="spread-heading" data-i18n="t2.c3.title">「空泛」的碩士，也許正是這個時代需要的能力。</h3>
+          <div class="prose">
+            <p data-i18n="t2.c3.p1">
+              這學期邊上課邊思考，我慢慢改變了對「太空泛的科系」的偏見。首先，碩士要花很多時間研究一個主題，如果它跟自己的興趣差太遠，其實會非常痛苦——重點應該是「這是不是我真的想要的」。
+            </p>
+            <p data-i18n="t2.c3.p2">
+              更重要的是，我開始觀察到：在 AI 時代裡，許多純粹的「硬實力」正逐漸被取代，反而是跨領域思考、同理心、溝通與整合這類「軟實力」變得越來越關鍵。那麼一個看似廣、看似「空泛」的碩士，真的不好嗎？也許恰恰相反——它反而是這個時代非常珍貴的能力。
+            </p>
+          </div>
+
+          <div class="aalto-callout">
+            <div class="aalto-header">
+              <span class="aalto-dot"></span>
+              <span data-i18n="t2.c3.aaltoTag">目前認真思考的方向</span>
+            </div>
+            <h4>Aalto University — Creative Sustainability</h4>
+            <p data-i18n-html="t2.c3.aaltoDesc">
+              透過這幾個月與自己、同學、老師的對話，我逐漸把目光對焦到芬蘭阿爾托大學的 <strong>Creative Sustainability</strong> 碩士學程——它把設計、商業、科技與永續放進同一個跨領域場域，讓我原本覺得「太廣」的背景，突然變成了一種優勢。在真的決定要不要申請碩士之前，我也開始想把「去 Aalto 交換」當成一次小小的原型測試。
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2.4 Stepping outside the bubble: Cold messaging & mentors -->
+      <article class="spread spread-narrow reveal">
+        <div class="chapter-label sage-label">
+          <span>09</span>
+          <span data-i18n="t2.c4.tag">新的行動力 · 破圈提問</span>
+        </div>
+        <h3 class="spread-heading" data-i18n="t2.c4.title">別只問同齡的朋友，去問走得更遠的人。</h3>
+        <div class="prose">
+          <p data-i18n="t2.c4.p1">
+            回頭看課後去找老師 Jenson 聊天那一次，讓我意外發現另一個很重要的盲點：以前遇到問題，我幾乎都只跟身邊的大學生朋友討論。但同一個年齡層、相似的生活圈，看到的觀點難免有它的極限。
+          </p>
+          <p data-i18n="t2.c4.p2">
+            那一次稍微被點醒的經驗，讓我覺得未來如果真的卡住、或想聽聽不一樣的思考方式，應該試著主動去問「那個領域更專業的人」或是「不同年齡層的長輩」。就算我本來不認識他們，也可以試著善用社群媒體與陌生開發，鼓起勇氣傳一則禮貌又真誠的訊息，問一個具體的小問題。這是我接下來很想嘗試的新能力。
+          </p>
+        </div>
+
+        <!-- Mini interactive draft card -->
+        <div class="message-draft-card">
+          <div class="draft-bar">
+            <span class="draft-dot"></span>
+            <span data-i18n="t2.c4.draftLabel">我給未來的自己的「第一則陌生開發小草稿」</span>
+          </div>
+          <p class="draft-body" data-i18n="t2.c4.draftText">
+            「您好！我目前是大四學生，最近正在探索 Aalto 的 Creative Sustainability 和跨領域永續設計。看到您的分享覺得很有啟發，不知道方不方便向您請教一個小問題……？」
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== CONVERGENCE ==================== -->
+    <section class="convergence-section reveal" id="convergence">
+      <div class="convergence-inner">
+        <p class="eyebrow center-eyebrow">
+          <span class="eyebrow-line"></span>
+          <span data-i18n="conv.eyebrow">INTERCONNECTEDNESS · 兩條線的交會</span>
+          <span class="eyebrow-line"></span>
+        </p>
+        <h2 class="convergence-title" data-i18n="conv.title">其實這兩個主軸，教我的是同一件事。</h2>
+
+        <!-- Crisp minimalist editorial SVG diagram -->
+        <div class="convergence-diagram" aria-label="Diagram showing Design and Future tracks converging into Start small, stay open">
+          <svg viewBox="0 0 820 250" class="conv-svg" role="img" aria-label="Two curves merging">
+            <!-- Curves cleanly separated from text labels -->
+            <path d="M 36 68 L 320 68 C 392 68, 410 125, 476 125" fill="none" stroke="#C96B4B" stroke-width="2.5" stroke-linecap="round" />
+            <path d="M 36 182 L 320 182 C 392 182, 410 125, 476 125" fill="none" stroke="#6E8765" stroke-width="2.5" stroke-linecap="round" />
+            <path d="M 476 125 L 784 125" fill="none" stroke="#2B2622" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round" />
+
+            <!-- Origin nodes -->
+            <circle cx="36" cy="68" r="7" fill="#C96B4B" />
+            <circle cx="36" cy="182" r="7" fill="#6E8765" />
+
+            <!-- Convergence ring -->
+            <circle cx="476" cy="125" r="18" fill="#F7F2E8" stroke="#2B2622" stroke-width="2" />
+            <circle cx="476" cy="125" r="6" fill="#C99341" />
+
+            <!-- Future node -->
+            <circle cx="784" cy="125" r="6" fill="#2B2622" />
+
+            <!-- Track 01 labels strictly ABOVE terracotta line -->
+            <text x="56" y="26" fill="#C96B4B" font-family="Noto Sans TC, Inter, sans-serif" font-size="13.5" font-weight="600" id="svgLabel1">TRACK 01 · 設計思考</text>
+            <text x="56" y="48" fill="#685F57" font-family="Noto Sans TC, Inter, sans-serif" font-size="12" id="svgSub1">放下「一次涵蓋所有問題」→ 從小物品與痛點開始</text>
+
+            <!-- Track 02 labels strictly BELOW sage line -->
+            <text x="56" y="212" fill="#6E8765" font-family="Noto Sans TC, Inter, sans-serif" font-size="13.5" font-weight="600" id="svgLabel2">TRACK 02 · 碩士與未來</text>
+            <text x="56" y="234" fill="#685F57" font-family="Noto Sans TC, Inter, sans-serif" font-size="12" id="svgSub2">放下「絕對正確的完美路線」→ 接納模糊、向外提問</text>
+
+            <!-- Convergence labels strictly above & below dashed axis -->
+            <text x="514" y="106" fill="#2B2622" font-family="Fraunces, Noto Serif TC, serif" font-size="15.5" font-weight="600" id="svgConvTitle">核心轉變</text>
+            <text x="514" y="152" fill="#685F57" font-family="Noto Sans TC, Inter, sans-serif" font-size="12.5" id="svgConvSub">從一個小而真實的起點開始行動</text>
+          </svg>
+        </div>
+
+        <p class="convergence-summary" data-i18n="conv.summary">
+          無論是設計一個錢包、一間令人安心的檢查室，還是設計自己接下來的幾年——它們都不用在一開始就「大而全」、也不用保證零彎路。當我不再用「會不會太小？」「會不會太空？」困住自己，反而終於看見可以踏出去的那一小步。
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== NEXT SMALL STEPS ==================== -->
+    <section class="next-section reveal" id="next-steps">
+      <div class="next-card">
+        <div class="next-header">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span data-i18n="next.eyebrow">UNFINISHED, HONESTLY · 誠實的未完待續</span>
+          </p>
+          <h2 class="next-title" data-i18n="next.title">接下來，我願意試試看的 4 件小事</h2>
+          <p class="next-sub" data-i18n="next.sub">
+            （點一下可以把這份便條紙上的小計畫打勾。）
+          </p>
+        </div>
+
+        <ul class="steps-list" id="stepsList">
+          <li class="step-item">
+            <label>
+              <input type="checkbox" />
+              <span class="custom-check" aria-hidden="true"></span>
+              <span class="step-copy">
+                <strong data-i18n="next.s0Title">把「去 Aalto 交換」當成一次人生的小型原型測試</strong>
+                <span data-i18n="next.s0Desc">親自去確認 Creative Sustainability 到底適不適合自己；也想和那邊的學生聊聊設計思考與永續，看看不同文化背景下的他們是怎麼思考、創新又是怎麼長出來的。</span>
+              </span>
+            </label>
+          </li>
+          <li class="step-item">
+            <label>
+              <input type="checkbox" />
+              <span class="custom-check" aria-hidden="true"></span>
+              <span class="step-copy">
+                <strong data-i18n="next.s1Title">傳出一則真誠的陌生開發訊息</strong>
+                <span data-i18n="next.s1Desc">試著聯繫 1 位在永續設計、或正在就讀／畢業於 Aalto Creative Sustainability 的學長姐或專家，問一個具體的小問題，跳出同溫層。（這目前是我的理想，不過說實話，真的鼓起勇氣做到應該會過一大段時間吧哈哈。）</span>
+              </span>
+            </label>
+          </li>
+          <li class="step-item">
+            <label>
+              <input type="checkbox" />
+              <span class="custom-check" aria-hidden="true"></span>
+              <span class="step-copy">
+                <strong data-i18n="next.s2Title">允許自己帶著「不確定」繼續研究碩士</strong>
+                <span data-i18n="next.s2Desc">不用規定自己每週完美打卡，而是保持好奇地多看 Aalto CS 與相關課程，相信直覺與興趣比「聽起來最硬派」更重要。</span>
+              </span>
+            </label>
+          </li>
+          <li class="step-item">
+            <label>
+              <input type="checkbox" />
+              <span class="custom-check" aria-hidden="true"></span>
+              <span class="step-copy">
+                <strong data-i18n="next.s3Title">從日常的小痛點行動設計</strong>
+                <span data-i18n="next.s3Desc">努力嘗試把目標縮小且貼近自己，例如先從一個今晚就能開始的睡眠小改變做起。（我真心希望我可以改變這個……）</span>
+              </span>
+            </label>
+          </li>
+        </ul>
+
+        <p class="steps-feedback hand-note" id="stepsFeedback" aria-live="polite"></p>
+      </div>
+
+      <!-- Future Zine Issues Roadmap -->
+      <div class="issues-shelf reveal" aria-labelledby="issues-heading">
+        <div class="issues-header">
+          <p class="eyebrow center-eyebrow">
+            <span class="eyebrow-line"></span>
+            <span data-i18n="issues.eyebrow">COMING EDITIONS · 未來的連載計畫</span>
+            <span class="eyebrow-line"></span>
+          </p>
+          <h3 id="issues-heading" class="issues-title" data-i18n="issues.title">這本手札，想繼續寫下去的下一期</h3>
+          <p class="issues-sub" data-i18n="issues.sub">如果這份網站不只是期末作業，而是我的數位誌，接下來的期數大概會長這樣——</p>
+        </div>
+
+        <div class="issues-grid">
+          <a href="#top" class="issue-card issue-current">
+            <div class="issue-top">
+              <span class="issue-num">ISSUE 01</span>
+              <span class="issue-badge badge-now" data-i18n="issues.b1">閱讀中 · NOW</span>
+            </div>
+            <h4 data-i18n="issues.t1">從模糊到對焦</h4>
+            <p data-i18n="issues.d1">這學期的設計思考轉折，以及不再那麼害怕「小」與「不確定」。</p>
+            <span class="issue-foot hand-note" data-i18n="issues.f1">↗ Autumn 2026</span>
+          </a>
+
+          <article class="issue-card issue-upcoming">
+            <div class="issue-top">
+              <span class="issue-num">ISSUE 02</span>
+              <span class="issue-badge badge-later" data-i18n="issues.b2">預留中</span>
+            </div>
+            <h4 data-i18n="issues.t2">真的去研究或申請 Aalto 交換的過程</h4>
+            <p data-i18n="issues.d2">把「先交換驗證」從想法變成一步一步的查資料、準備與申請紀錄。</p>
+            <span class="issue-foot hand-note" data-i18n="issues.f2">To be written…</span>
+          </article>
+
+          <article class="issue-card issue-upcoming">
+            <div class="issue-top">
+              <span class="issue-num">ISSUE 03</span>
+              <span class="issue-badge badge-later" data-i18n="issues.b3">預留中</span>
+            </div>
+            <h4 data-i18n="issues.t3">在芬蘭交換時，和當地學生聊設計思考與永續的筆記</h4>
+            <p data-i18n="issues.d3">親眼看看那裡的環境與思維方式，記錄不同文化裡「創新」是怎麼長出來的。</p>
+            <span class="issue-foot hand-note" data-i18n="issues.f3">Maybe from Espoo / Helsinki</span>
+          </article>
+
+          <article class="issue-card issue-upcoming">
+            <div class="issue-top">
+              <span class="issue-num">ISSUE 04</span>
+              <span class="issue-badge badge-later" data-i18n="issues.b4">預留中</span>
+            </div>
+            <h4 data-i18n="issues.t4">回頭看當年的「模糊」，最後自己真正走去哪裡了</h4>
+            <p data-i18n="issues.d4">給未來自己的一封回信——不管是念了 Creative Sustainability，還是走向一條沒想過的路。</p>
+            <span class="issue-foot hand-note" data-i18n="issues.f4">A letter to future me</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER / COLOPHON ==================== -->
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div class="colophon-left">
+        <p class="colophon-title" data-i18n="footer.title">感謝這三、四個月裡，每個讓我鬆一口氣與茅塞頓開的瞬間。</p>
+        <p class="colophon-thanks" data-i18n="footer.thanks">
+          Thank you to Jenson, the speakers, and my classmates — especially my groupmates who laughed with me over our late-night persona poster.
+        </p>
+      </div>
+      <div class="colophon-right">
+        <div class="signature-block">
+          <span class="sig-label" data-i18n="footer.signed">Written &amp; Reflected by</span>
+          <span class="sig-name">Iris</span>
+          <span class="sig-date">December 2026</span>
+        </div>
+        <button type="button" class="print-btn" id="printBtn" data-i18n="footer.print">列印 / 存成 PDF 備份</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for the uploaded class poster -->
+  <div class="lightbox" id="posterModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalCaption">
+    <div class="lightbox-backdrop" id="modalBackdrop"></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="modalClose" aria-label="Close image preview">×</button>
+      <img
+        src="assets/late-night-persona.jpg"
+        alt="Full view of the hand-drawn late-night sleep empathy persona poster"
+      />
+      <p id="modalCaption" data-i18n="t1.c2.modalCap">
+        課堂同理心活動手繪海報：我們組員一起描繪的「晚睡女大生」與 4 個生活目標（與組員 Max、Luise 共同創作）。
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

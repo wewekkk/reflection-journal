@@ -1,0 +1,85 @@
+<svg viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" fill="none" />
+
+  <!-- Soft sunlit Nordic sky glow -->
+  <circle cx="320" cy="176" r="142" fill="#F4E8D2" opacity="0.78" />
+  <circle cx="484" cy="138" r="34" fill="#E5C58A" opacity="0.85" />
+
+  <!-- Soft distant hills -->
+  <path d="M40 318 C148 228, 274 236, 392 292 C474 330, 540 278, 600 288 V418 H40 Z" fill="#DDE5D8" />
+  <path d="M40 342 C164 294, 286 306, 408 268 C488 242, 550 264, 600 284 V418 H40 Z" fill="#BACAB3" opacity="0.78" />
+
+  <!-- Minimalist Nordic Architectural Arches (gentle nod to Aalto University) -->
+  <g transform="translate(362 178)">
+    <rect x="0" y="0" width="124" height="92" rx="6" fill="#FCF9F3" stroke="#2B2622" stroke-width="1.7" />
+    <path d="M18 92 V46 C18 32 32 24 44 24 C56 24 68 32 68 46 V92" fill="#E8C9BA" stroke="#2B2622" stroke-width="1.5" />
+    <path d="M78 92 V56 C78 46 88 40 96 40 C104 40 112 46 112 56 V92" fill="#DCE6E9" stroke="#2B2622" stroke-width="1.5" />
+    <line x1="0" y1="0" x2="124" y2="0" stroke="#C96B4B" stroke-width="4" stroke-linecap="round" />
+  </g>
+
+  <!-- Multiple winding soft paths converging gently across the hills -->
+  <path d="M148 418 C186 364, 232 344, 280 330 C340 312, 384 296, 412 268" stroke="#FCF9F3" stroke-width="18" stroke-linecap="round" fill="none" opacity="0.85" />
+  <path d="M148 418 C186 364, 232 344, 280 330 C340 312, 384 296, 412 268" stroke="#2B2622" stroke-width="1.3" stroke-dasharray="5 6" stroke-linecap="round" fill="none" opacity="0.55" />
+
+  <!-- Secondary branching curious path -->
+  <path d="M276 332 C226 304, 198 282, 166 244" stroke="#F4E8D2" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.7" />
+  <path d="M276 332 C226 304, 198 282, 166 244" stroke="#C99341" stroke-width="1.3" stroke-dasharray="4 5" stroke-linecap="round" fill="none" opacity="0.7" />
+
+  <!-- Dashed communication thread between two origami paper airplanes (reaching out across ages/fields) -->
+  <path d="M116 146 C188 102, 274 176, 336 122 C378 84, 424 114, 464 84" stroke="#4F7480" stroke-width="1.6" stroke-dasharray="5 5" fill="none" />
+
+  <!-- Paper Airplane 1 (left, launching out) -->
+  <g transform="translate(86 128) rotate(-18)">
+    <path d="M0 18 L48 0 L28 32 L20 20 Z" fill="#FCF9F3" stroke="#2B2622" stroke-width="1.5" stroke-linejoin="round" />
+    <path d="M48 0 L20 20 L24 28 Z" fill="#DCE6E9" stroke="#2B2622" stroke-width="1.3" stroke-linejoin="round" />
+  </g>
+
+  <!-- Paper Airplane 2 (top right, carrying reply/connection) -->
+  <g transform="translate(454 66) rotate(-12)">
+    <path d="M0 14 L42 0 L24 26 L18 16 Z" fill="#C96B4B" opacity="0.92" stroke="#2B2622" stroke-width="1.5" stroke-linejoin="round" />
+    <path d="M42 0 L18 16 L22 22 Z" fill="#E8C9BA" stroke="#2B2622" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+
+  <!-- Foreground Brass Compass (symbolizing inner curiosity & direction) -->
+  <g transform="translate(152 308)">
+    <!-- Ring top -->
+    <circle cx="0" cy="-76" r="10" fill="none" stroke="#C99341" stroke-width="3.5" />
+    <circle cx="0" cy="-76" r="10" fill="none" stroke="#2B2622" stroke-width="1.2" />
+    <!-- Outer shadow -->
+    <circle cx="6" cy="10" r="62" fill="#2B2622" opacity="0.1" />
+    <!-- Outer brass rim -->
+    <circle cx="0" cy="0" r="62" fill="#D4A152" stroke="#2B2622" stroke-width="2" />
+    <circle cx="0" cy="0" r="52" fill="#FCF9F3" stroke="#2B2622" stroke-width="1.6" />
+    <!-- Compass degree ticks -->
+    <g stroke="#2B2622" stroke-width="1.6" stroke-linecap="round">
+      <line x1="0" y1="-48" x2="0" y2="-38" />
+      <line x1="0" y1="38" x2="0" y2="48" />
+      <line x1="-48" y1="0" x2="-38" y2="0" />
+      <line x1="38" y1="0" x2="48" y2="0" />
+    </g>
+    <g stroke="#8F8479" stroke-width="1.2">
+      <line x1="-30" y1="-30" x2="-24" y2="-24" />
+      <line x1="30" y1="-30" x2="24" y2="-24" />
+      <line x1="-30" y1="30" x2="-24" y2="24" />
+      <line x1="30" y1="30" x2="24" y2="24" />
+    </g>
+    <!-- Tilted needle pointing toward Aalto / northeast horizon -->
+    <g transform="rotate(34)">
+      <path d="M0 -36 L9 0 L0 -4 L-9 0 Z" fill="#C96B4B" stroke="#2B2622" stroke-width="1.3" stroke-linejoin="round" />
+      <path d="M0 36 L9 0 L0 4 L-9 0 Z" fill="#4F7480" stroke="#2B2622" stroke-width="1.3" stroke-linejoin="round" />
+    </g>
+    <circle cx="0" cy="0" r="5.5" fill="#C99341" stroke="#2B2622" stroke-width="1.5" />
+  </g>
+
+  <!-- Botanical Sage Leaf Sprig (Creative Sustainability motif) -->
+  <g transform="translate(466 286) rotate(12)">
+    <path d="M12 118 C16 74, 34 38, 62 6" stroke="#2B2622" stroke-width="2" stroke-linecap="round" fill="none" />
+    <path d="M20 84 C-4 82, -16 64, -4 50 C14 52, 22 68, 20 84 Z" fill="#6E8765" stroke="#2B2622" stroke-width="1.5" />
+    <path d="M32 60 C56 64, 72 48, 64 32 C46 34, 34 46, 32 60 Z" fill="#9BB392" stroke="#2B2622" stroke-width="1.5" />
+    <path d="M40 38 C16 32, 6 14, 18 0 C34 4, 42 22, 40 38 Z" fill="#6E8765" stroke="#2B2622" stroke-width="1.5" />
+    <path d="M54 20 C76 22, 88 10, 82 -4 C66 -2, 56 8, 54 20 Z" fill="#A6BC9B" stroke="#2B2622" stroke-width="1.5" />
+  </g>
+
+  <!-- Clean ground baseline -->
+  <line x1="60" y1="418" x2="580" y2="418" stroke="#2B2622" stroke-width="1.6" stroke-linecap="round" />
+</svg>
