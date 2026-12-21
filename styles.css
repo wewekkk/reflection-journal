@@ -318,6 +318,10 @@ html[lang="en"] .hero-title {
   box-shadow: 0 8px 24px rgba(43, 38, 34, 0.04);
 }
 
+html[lang="en"] .focus-widget {
+  max-width: 520px;
+}
+
 .focus-widget-top {
   display: flex;
   justify-content: space-between;
@@ -327,14 +331,18 @@ html[lang="en"] .hero-title {
 }
 
 .focus-readout {
+  flex: 0 0 4.5ch;
   font-family: var(--font-serif-en);
   font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
   color: var(--terracotta);
   font-weight: 600;
+  text-align: right;
 }
 
 .focus-slider-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
   align-items: center;
   gap: 0.75rem;
 }
@@ -358,11 +366,12 @@ html[lang="en"] .hero-title {
 input[type="range"]#focusRange {
   -webkit-appearance: none;
   appearance: none;
-  flex: 1;
-  height: 4px;
-  background: linear-gradient(90deg, var(--paper-deep), var(--terracotta));
+  width: 100%;
+  min-width: 0;
+  height: 24px;
+  margin: 0;
+  background: linear-gradient(90deg, var(--paper-deep), var(--terracotta)) center / 100% 4px no-repeat;
   border-radius: 999px;
-  outline: none;
   cursor: pointer;
 }
 
@@ -375,11 +384,6 @@ input[type="range"]#focusRange::-webkit-slider-thumb {
   background: var(--paper-soft);
   border: 2.5px solid var(--terracotta);
   box-shadow: 0 3px 10px rgba(43, 38, 34, 0.16);
-  transition: transform 0.15s ease;
-}
-
-input[type="range"]#focusRange::-webkit-slider-thumb:hover {
-  transform: scale(1.12);
 }
 
 input[type="range"]#focusRange::-moz-range-thumb {
